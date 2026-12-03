@@ -1,0 +1,19 @@
+{
+  "name": "ParadoxKey",
+  "short_name": "ParadoxKey",
+  "description": "Zero-Knowledge Cross-Platform Password Manager & 2FA Authenticator",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060807",
+  "theme_color": "#060807",
+  "categories": ["security", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/icon.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

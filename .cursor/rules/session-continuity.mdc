@@ -1,0 +1,21 @@
+---
+description: Mandatory Session Startup & Continuity Protocol ("Where We Stopped")
+globs: *
+alwaysApply: true
+---
+
+# Mandatory Session Startup Protocol ("Where We Stopped")
+
+Whenever a new chat or turn starts in this repository:
+1. **Never ask the user to re-explain the project or status.**
+2. **Read `PROJECT_BRAIN.md`**:
+   - Inspect the `Current Execution State ("Where We Stopped")` table.
+   - Extract the `Active Slice` and `Exact Next Step`.
+3. **Read `PLAN.md`**:
+   - Check the active slice checklist and acceptance criteria.
+4. **Report and Resume**:
+   - State: "Resuming from where we stopped: [Active Slice]. Next step: [Exact Next Step]".
+   - Immediately proceed with that specific task.
+5. **Always Update State on Completion**:
+   - Check off tasks `[x]` in `PLAN.md`.
+   - Update `Last Completed Action` and `Exact Next Step` in `PROJECT_BRAIN.md`.

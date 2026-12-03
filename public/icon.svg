@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#0f172a"/>
+  <rect x="32" y="32" width="448" height="448" rx="96" stroke="#38bdf8" stroke-width="8" stroke-opacity="0.3"/>
+  <!-- Shield outline -->
+  <path d="M256 96L384 152V264C384 340 329.3 408.8 256 424C182.7 408.8 128 340 128 264V152L256 96Z" fill="#1e293b" stroke="#38bdf8" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Keyhole / Lock Body -->
+  <circle cx="256" cy="240" r="28" fill="#38bdf8"/>
+  <path d="M244 256H268L276 320H236L244 256Z" fill="#38bdf8"/>
+</svg>

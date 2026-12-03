@@ -1,0 +1,28 @@
+# Cursor Rules: Cross-Platform Password Manager
+
+## Project Context & Principles
+You are working on a zero-knowledge, cross-platform (Windows & Android) password manager built as an installable Progressive Web App (PWA) with real-time Firebase cloud synchronization.
+
+## Mandatory Workflow & State Management
+1. **Always Start With "Where We Stopped"**:
+   - Before taking any action or writing code, read `PROJECT_BRAIN.md` -> Section 2: "Current Execution State ('Where We Stopped')".
+   - Identify the `Active Slice` and `Exact Next Step`.
+2. **Consult the Plan**:
+   - Open `PLAN.md` and locate the active slice.
+   - Work strictly within the scope of that slice. Do not jump ahead or write code for future slices.
+3. **Continuous State Updates**:
+   - Whenever you complete a sub-task, check off its item `[x]` in `PLAN.md`.
+   - Update `PROJECT_BRAIN.md` with:
+     - `Last Completed Action`
+     - `Exact Next Step`
+4. **Enforce Zero-Knowledge Security Rules**:
+   - Plaintext passwords/notes must NEVER be logged, transmitted to Firebase, or stored unencrypted.
+   - Only use AES-256-GCM via the Web Crypto API (`window.crypto.subtle`).
+   - All encryption keys must remain in volatile memory and be scrubbed on lock.
+
+## Key Files Reference
+- `SPEC.md`: Product requirements, inputs, outputs, and master test.
+- `GOAL.md`: Project vision, milestones, and success criteria.
+- `PLAN.md`: Vertical slice checklists and acceptance tests.
+- `PROJECT_BRAIN.md`: Architecture ledger, ADRs, and active execution state.
+- `AGENTS.md`: Full operating directives for AI agents.
