@@ -8,7 +8,8 @@ import { CanaryData } from './types';
 import { encryptText, decryptText } from './cipher';
 import { uint8ArrayToBase64, base64ToUint8Array } from './utils';
 
-export const CANARY_MAGIC_VALUE = 'ANTIGRAVITY_VAULT_CANARY_V1_OK';
+export const CANARY_MAGIC_VALUE = 'PARADOXKEY_VAULT_CANARY_V1_OK';
+const LEGACY_CANARY_MAGIC_VALUE = 'ANTIGRAVITY_VAULT_CANARY_V1_OK';
 
 /**
  * Creates a new canary record from a derived master key and salt.
@@ -46,7 +47,7 @@ export async function validateCanary(
       canary.canaryIv,
       candidateKey
     );
-    return decrypted === CANARY_MAGIC_VALUE;
+    return decrypted === CANARY_MAGIC_VALUE || decrypted === LEGACY_CANARY_MAGIC_VALUE;
   } catch {
     // Decryption failed due to authentication tag mismatch or bad key
     return false;
